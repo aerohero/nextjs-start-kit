@@ -1,0 +1,4 @@
+{
+    // 알 수 없는 CSS at-rule(@tailwind, @apply 등) 경고를 무시합니다
+    "css.lint.unknownAtRules": "ignore"
+}
