@@ -16,6 +16,14 @@
         "TEMPLATES_USE": "en",
         "ENABLE_GUI": "true"
       }
+    },
+    "stitch": {
+      "url": "https://stitch.googleapis.com/mcp",
+      "type": "http",
+      "headers": {
+        "Accept": "application/json",
+        "X-Goog-Api-Key": "${STITCH_API_KEY}"
+      }
     }
   }
 }
